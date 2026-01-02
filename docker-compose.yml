@@ -1,0 +1,18 @@
+services:
+  lovebot:
+    build: .
+    container_name: love-date-bot
+    restart: unless-stopped
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+    env_file:
+      - .env
+    environment:
+      - PYTHONUNBUFFERED=1
+      - TZ=${TIMEZONE:-Asia/Krasnoyarsk}
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
