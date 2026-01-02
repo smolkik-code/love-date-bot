@@ -20,7 +20,7 @@
 
 ## Установка для разработки
 ```bash
-git clone https://github.com/ваш-username/love-date-bot.git
+git clone https://github.com/smolkik-code/love-date-bot
 cd love-date-bot
 python -m venv venv
 source venv/bin/activate  # Linux/Mac
